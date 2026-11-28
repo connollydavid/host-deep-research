@@ -1,6 +1,6 @@
 [package]
 name = "host-deep-research"
-version = "0.1.0"
+version = "0.2.0"
 edition = "2021"
 license = "Unlicense"
 description = "A deep-research shim over the pinned OpenCode harness and the confirmed arm"
