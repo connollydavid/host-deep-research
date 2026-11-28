@@ -1,0 +1,18 @@
+[package]
+name = "host-deep-research"
+version = "0.1.0"
+edition = "2021"
+license = "Unlicense"
+description = "A deep-research shim over the pinned OpenCode harness and the confirmed arm"
+build = "build.rs"
+
+[[bin]]
+name = "host-deep-research"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true

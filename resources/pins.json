@@ -1,0 +1,54 @@
+{
+  "product": "host-deep-research",
+  "harness": {
+    "tag": "v2.4.2",
+    "asset": "opencode-linux-x64.tar.gz",
+    "archive_sha256": "452912288f934d1771bd5bd0d8611ba3a6adc3db3ac3333c37facf373770ba66",
+    "binary_sha256": "523b1502d1d556998b0904235cef65eb1d8cf8362b4e2faa7ae7a170c9a44cd4",
+    "version_line": "opencode v2.4.2",
+    "source": "https://github.com/anomalyco/opencode/releases/tag/v2.4.2"
+  },
+  "model": {
+    "provider": "api.d07yx58.net",
+    "route": "qwen3.8-flash-next",
+    "route_entry": "qwen*",
+    "backend": "openai/qwen3.8-flash-next",
+    "deployment_id": "64e4a3742445b5bf58b5e6b75f83b9a84b87cfe19b47692b7984419f71804bf6",
+    "max_input_tokens": 500000,
+    "max_output_tokens": 524288,
+    "bearer_env": "ROPE_BEARER"
+  },
+  "benchmark": {
+    "name": "simpleqa",
+    "dataset_url": "https://openaipublic.blob.core.windows.net/simple-evals/simple_qa_test_set.csv",
+    "dataset_sha256": "feee3f7e7db3617e94e8fcf1977b756ec420ef8568f4e0fcbbe0e92e9d5fc032"
+  },
+  "search": {
+    "provider": "exa",
+    "engine_hosts": ["duckduckgo.com", "google.com", "bing.com", "search.yahoo.com"]
+  },
+  "caps": {
+    "prompt_tokens": 300000,
+    "completion_tokens": 100000,
+    "tool_calls": 60,
+    "wall_seconds": 10800
+  },
+  "default_arm": "null",
+  "arms": {
+    "null": {
+      "license": "Unlicense (house prompt)",
+      "native_search": "exa",
+      "third_party": []
+    },
+    "hffmnnj": {
+      "license": "MIT",
+      "pin": "d977301",
+      "native_search": "none",
+      "embedding": "off",
+      "third_party": ["hffmnnj/opencode-deep-research"]
+    }
+  },
+  "optional_arms": {
+    "gptr-mcp": "out: no license at the pin and it is an MCP server, not a deep-research arm"
+  }
+}
